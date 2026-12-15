@@ -32,6 +32,14 @@ For local play, open `index.html` in a modern desktop browser. Turn on Num Lock.
 
 The game has no account, analytics, advertising, external libraries or server-side game logic. Pilot data is stored locally in your browser; the host may have its own normal access logs. Use Settings (7), then Plus, to export a backup before clearing storage, changing browsers or moving from the offline file to the hosted game. Do not upload personal backup files into the public repository. Certifications are game-specific achievements, not accredited professional credentials.
 
-## Distribution
+## License and Distribution
 
-This release is prepared for the repository owner to publish. No open-source license has been selected. A public GitHub repository exposes its contents and permits viewing and forking under GitHub's terms; decide on a license before inviting reuse or redistribution. Do not treat the repository as confidential. 
+Copyright © 2026 Bill English. All rights reserved.
+
+NUMBLASTER: Galactic Defense is proprietary software, made available free of charge for personal gameplay, education, and skill development.
+
+Players are encouraged to share the official game link. Unauthorized modification, redistribution, rehosting, commercial exploitation, and reuse of protected source code or game assets are prohibited, subject to applicable law and platform terms.
+
+Public source code availability does not constitute an open-source license.
+
+See the [LICENSE] file for full licensing terms.
